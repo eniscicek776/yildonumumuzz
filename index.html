@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>1. Yıl Dönümümüz Kutlu Olsun ❤️ | Aşkımızın Gülü</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Cinzel Decorative, Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome İkonlar -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        display: ['"Cinzel Decorative"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+            user-select: none;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100dvh;
+            overflow: hidden;
+            background: #0a0106;
+        }
+
+        /* GPU Dostu Derin Gece Bordosu & Kadife Aşk Arka Planı */
+        .aurora-bg {
+            position: fixed;
+            inset: 0;
+            background: 
+                radial-gradient(circle at 28% 28%, rgba(225, 29, 72, 0.22) 0%, transparent 52%),
+                radial-gradient(circle at 74% 72%, rgba(190, 18, 60, 0.18) 0%, transparent 52%),
+                radial-gradient(circle at 50% 50%, #2a0413 0%, #120108 58%, #060003 100%);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* Romantik Merkez Nabız Işıltısı */
+        .center-pulse-glow {
+            position: fixed;
+            inset: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(244, 63, 94, 0.24) 0%, rgba(251, 191, 36, 0.08) 34%, transparent 64%);
+            z-index: 1;
+            pointer-events: none;
+            will-change: transform, opacity;
+            animation: centerHeartbeat 3.4s ease-in-out infinite;
+        }
+
+        @keyframes centerHeartbeat {
+            0%, 100% { transform: scale3d(0.95, 0.95, 1); opacity: 0.72; }
+            50% { transform: scale3d(1.12, 1.12, 1); opacity: 1; }
+        }
+
+        /* Tam Ekran İnteraktif Canvas */
+        #garden-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 2;
+            touch-action: manipulation;
+        }
+
+        /* Açılış Anında Hafif Romantik Enerji Titreşimi */
+        .romantic-shake {
+            animation: romanticPulseShake 0.65s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+        }
+
+        @keyframes romanticPulseShake {
+            0%, 100% { transform: translate3d(0, 0, 0); }
+            15% { transform: translate3d(-4px, 3px, 0); }
+            30% { transform: translate3d(4px, -3px, 0); }
+            45% { transform: translate3d(-3px, -2px, 0); }
+            60% { transform: translate3d(3px, 2px, 0); }
+            75% { transform: translate3d(-2px, 1px, 0); }
+        }
+
+        /* Başlangıç Tomurcuk / Tohum Ekranı */
+        #seed-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 10;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            will-change: transform, opacity;
+            transition: opacity 0.85s cubic-bezier(0.4, 0, 0.2, 1), transform 0.85s ease;
+            cursor: pointer;
+        }
+
+        #seed-overlay.hidden-fade {
+            opacity: 0;
+            transform: scale3d(1.24, 1.24, 1);
+            pointer-events: none;
+        }
+
+        /* Sihirli Kırmızı Gül Tomurcuğu Animasyonu */
+        .magic-bud-wrapper {
+            position: relative;
+            width: 156px;
+            height: 156px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .bud-halo {
+            position: absolute;
+            inset: -26px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(244, 63, 94, 0.55) 0%, rgba(251, 191, 36, 0.24) 48%, transparent 72%);
+            will-change: transform, opacity;
+            animation: pulseHalo 2.4s ease-in-out infinite;
+        }
+
+        .bud-ring {
+            position: absolute;
+            inset: 4px;
+            border-radius: 50%;
+            border: 1.5px dashed rgba(253, 224, 71, 0.58);
+            will-change: transform;
+            animation: spinRing 12s linear infinite;
+        }
+
+        .bud-orbit {
+            position: absolute;
+            inset: -6px;
+            will-change: transform;
+            animation: spinRing 7s linear infinite reverse;
+        }
+
+        .bud-core {
+            position: relative;
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 30%, #ffe4e6 0%, #fb7185 28%, #be123c 70%, #4c0519 100%);
+            box-shadow: 0 0 32px rgba(225, 29, 72, 0.85), inset 0 0 14px rgba(253, 224, 71, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            will-change: transform;
+            animation: budBeat 1.85s ease-in-out infinite;
+        }
+
+        @keyframes pulseHalo {
+            0%, 100% { transform: scale3d(0.92, 0.92, 1); opacity: 0.72; }
+            50% { transform: scale3d(1.2, 1.2, 1); opacity: 1; }
+        }
+
+        @keyframes spinRing {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes budBeat {
+            0%, 100% { transform: scale3d(1, 1, 1); }
+            16% { transform: scale3d(1.13, 1.13, 1); }
+            32% { transform: scale3d(1.03, 1.03, 1); }
+            48% { transform: scale3d(1.16, 1.16, 1); }
+        }
+
+        /* Altın-Bordo Çerçeveli Romantik Mesaj Kartı (Blur'suz 60 FPS Cam Efekti) */
+        #message-container {
+            position: fixed;
+            inset: 0;
+            z-index: 8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.25rem;
+            pointer-events: none;
+            opacity: 0;
+            will-change: transform, opacity;
+            transform: scale3d(0.88, 0.88, 1) translate3d(0, 14px, 0);
+            transition: opacity 1.25s cubic-bezier(0.22, 1, 0.36, 1), transform 1.25s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        #message-container.visible {
+            opacity: 1;
+            transform: scale3d(1, 1, 1) translate3d(0, 0, 0);
+        }
+
+        .luxury-message-box {
+            position: relative;
+            max-width: 92vw;
+            width: 440px;
+            padding: 1.85rem 1.5rem;
+            border-radius: 2rem;
+            background: 
+                linear-gradient(145deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0.01) 45%, rgba(225, 29, 72, 0.14) 100%),
+                radial-gradient(circle at center, rgba(44, 5, 20, 0.88) 0%, rgba(18, 2, 9, 0.84) 100%);
+            border: 1.5px solid rgba(253, 224, 71, 0.48);
+            box-shadow: 0 14px 42px rgba(0, 0, 0, 0.72), 0 0 34px rgba(225, 29, 72, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+            text-align: center;
+            pointer-events: auto;
+        }
+
+        /* Altın Varak Parıltı Metni */
+        .gold-shimmer-text {
+            background: linear-gradient(
+                110deg,
+                #fde68a 10%,
+                #ffffff 30%,
+                #fbbf24 50%,
+                #fffbeb 70%,
+                #f59e0b 90%
+            );
+            background-size: 220% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: goldShimmer 4.5s linear infinite;
+        }
+
+        @keyframes goldShimmer {
+            0% { background-position: 0% center; }
+            100% { background-position: 220% center; }
+        }
+
+        /* Kontrol Butonları (Bordo-Altın GPU Dostu) */
+        .glass-btn {
+            background: linear-gradient(145deg, rgba(46, 6, 22, 0.88), rgba(22, 3, 11, 0.88));
+            border: 1px solid rgba(253, 224, 71, 0.38);
+            color: #fef3c7;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+            transition: transform 0.18s ease, border-color 0.18s ease;
+        }
+
+        .glass-btn:active {
+            transform: scale3d(0.93, 0.93, 1);
+        }
+
+        .glass-btn:hover {
+            border-color: rgba(253, 224, 71, 0.75);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Derin Gece Bordosu Arka Plan & Merkez Nabız Işıltısı -->
+    <div class="aurora-bg"></div>
+    <div class="center-pulse-glow"></div>
+
+    <!-- Tam Ekran Aşk Gülü & Kalp Parçacık Kanvası -->
+    <canvas id="garden-canvas"></canvas>
+
+    <!-- Üst Kontroller (Müzik & Mesajı Özelleştir) -->
+    <div class="fixed top-4 left-4 right-4 z-20 flex items-center justify-between pointer-events-none">
+        <button id="audio-toggle-btn" onclick="toggleAudio()" aria-label="Müziği Aç/Kapat" class="pointer-events-auto glass-btn px-3.5 py-2.5 rounded-full flex items-center gap-2 text-xs font-medium">
+            <i id="audio-icon" class="fa-solid fa-volume-xmark text-amber-300"></i>
+            <span id="audio-label">Müzik</span>
+        </button>
+
+        <button onclick="openEditModal()" aria-label="Mesajı Özelleştir" class="pointer-events-auto glass-btn px-3.5 py-2.5 rounded-full flex items-center gap-2 text-xs font-medium">
+            <i class="fa-solid fa-wand-magic-sparkles text-rose-400"></i>
+            <span>Mesajı Özelleştir</span>
+        </button>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 1. BAŞLANGIÇ EKRANI (SİHİRLİ KIRMIZI GÜL)  -->
+    <!-- ========================================== -->
+    <div id="seed-overlay" onclick="triggerBloomSequence()">
+        <div class="magic-bud-wrapper mb-8">
+            <div class="bud-halo"></div>
+            <div class="bud-ring"></div>
+            <!-- Yörüngede Dönen Altın Kıvılcımlar ve Minik Kalpler -->
+            <div class="bud-orbit">
+                <i class="fa-solid fa-heart text-rose-400 text-xs absolute -top-1.5 left-1/2 -translate-x-1/2 drop-shadow-[0_0_6px_rgba(251,113,133,0.9)]"></i>
+                <i class="fa-solid fa-sparkles text-amber-300 text-xs absolute -bottom-1.5 left-1/2 -translate-x-1/2"></i>
+                <i class="fa-solid fa-heart text-amber-300 text-[10px] absolute top-1/2 -left-2 -translate-y-1/2"></i>
+                <i class="fa-solid fa-heart text-pink-300 text-[10px] absolute top-1/2 -right-2 -translate-y-1/2"></i>
+            </div>
+            <div class="bud-core">
+                <!-- SVG Kırmızı Gül Tomurcuğu İkonu -->
+                <svg class="w-11 h-11 text-white drop-shadow-[0_0_12px_rgba(255,228,230,0.95)]" viewBox="0 0 64 64" fill="currentColor">
+                    <path d="M32 8C23 8 16 15 16 24c0 7 5 13 12 15v13c-4-2-9-3-13-1 3 5 9 7 15 6v3h4v-3c6 1 12-1 15-6-4-2-9-1-13 1V39c7-2 12-8 12-15 0-9-7-16-16-16zm0 6c5.5 0 10 4.5 10 10 0 4.5-3 8.3-7.2 9.5C36.8 31.3 38 28.3 38 25c0-3.3-2.7-6-6-6s-6 2.7-6 6c0 3.3 1.2 6.3 3.2 8.5C25 32.3 22 28.5 22 24c0-5.5 4.5-10 10-10z"/>
+                </svg>
+            </div>
+        </div>
+
+        <div class="text-center px-6 space-y-2.5 max-w-sm">
+            <p class="text-xs uppercase tracking-[0.28em] text-amber-300/95 font-semibold animate-pulse">
+                🌹 1. Yılımıza Özel 🌹
+            </p>
+            <h1 class="font-serif text-2xl sm:text-3xl font-bold text-white drop-shadow-[0_2px_18px_rgba(225,29,72,0.95)] leading-snug">
+                Dokun ve Aşkımızın Çiçeğini Aç ❤️
+            </h1>
+            <p class="text-xs text-rose-200/80 pt-1">
+                (Ekrana dokun ve mucizeyi izle...)
+            </p>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 2. ROMANTİK MESAJ KARTI (GÜL AÇINCA)       -->
+    <!-- ========================================== -->
+    <div id="message-container">
+        <div class="luxury-message-box">
+            <!-- Üst Süsleme -->
+            <div class="flex items-center justify-center gap-2 text-amber-300/95 text-xs tracking-[0.25em] uppercase mb-3 font-semibold">
+                <span>♥</span>
+                <span id="msg-subtitle">365 Gün • Sonsuz Aşk</span>
+                <span>♥</span>
+            </div>
+
+            <!-- Ana Altın Varaklı Mesaj -->
+            <h2 id="msg-line-1" class="font-serif text-2xl sm:text-3xl font-bold gold-shimmer-text leading-snug mb-2">
+                Seni Çok Seviyorum, İyi Ki Varsın!
+            </h2>
+            
+            <p id="msg-line-2" class="font-serif italic text-xl sm:text-2xl font-semibold text-rose-100 drop-shadow-[0_2px_12px_rgba(225,29,72,0.85)] mt-2">
+                1. Yıl Dönümümüz Kutlu Olsun ❤️
+            </p>
+
+            <!-- İsim İmza Alanı -->
+            <p id="msg-signature" class="hidden text-xs text-amber-200/95 mt-4 pt-3 border-t border-amber-300/25 font-medium tracking-wider"></p>
+
+            <!-- Etkileşim İpucu -->
+            <p class="text-[11px] text-rose-200/75 mt-4 flex items-center justify-center gap-1.5">
+                <i class="fa-solid fa-heart text-rose-400"></i>
+                <span>Ekranda istediğin yere dokunarak yeni kırmızı güller açtırabilirsin</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 3. ALT AKSİYON BUTONLARI                   -->
+    <!-- ========================================== -->
+    <div id="bottom-controls" class="fixed bottom-5 left-4 right-4 z-20 flex items-center justify-center gap-3 opacity-0 pointer-events-none transition-opacity duration-1000">
+        <button onclick="replayBloom()" class="glass-btn px-4 py-3 rounded-full flex items-center gap-2 text-xs font-semibold">
+            <span>Yeniden Aç ✨</span>
+        </button>
+
+        <button onclick="triggerPetalRain()" class="px-5 py-3 rounded-full bg-gradient-to-r from-rose-700 via-red-600 to-amber-500 text-white text-xs font-bold shadow-[0_0_25px_rgba(225,29,72,0.75)] active:scale-95 transition flex items-center gap-2 border border-amber-300/40">
+            <span>Gül Yağmuru 🌹</span>
+        </button>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 4. MESAJ DÜZENLEME & PAYLAŞIM MODALI       -->
+    <!-- ========================================== -->
+    <div id="edit-modal" class="fixed inset-0 z-50 hidden bg-black/80 flex items-center justify-center p-4">
+        <div class="w-full max-w-md rounded-3xl bg-[#1c040d] border border-amber-400/40 p-6 text-white space-y-4 shadow-2xl">
+            <div class="flex items-center justify-between border-b border-rose-500/20 pb-3">
+                <div>
+                    <h3 class="font-serif text-lg font-bold text-amber-300">Aşk Mesajını Özelleştir</h3>
+                    <p class="text-xs text-rose-200/75">Kaydettiğinde sevgiline özel paylaşım linki kopyalanır.</p>
+                </div>
+                <button onclick="closeEditModal()" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <form onsubmit="saveCustomMessage(event)" class="space-y-3.5 text-left">
+                <div>
+                    <label class="block text-xs font-medium text-rose-200 mb-1">Üst Başlık (Altın Yazı)</label>
+                    <input type="text" id="input-line-1" required class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-rose-400/25 text-sm text-white focus:outline-none focus:border-amber-400">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-medium text-rose-200 mb-1">Ana Mesaj (1. Yıl Kutlaması)</label>
+                    <input type="text" id="input-line-2" required class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-rose-400/25 text-sm text-white focus:outline-none focus:border-amber-400">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-medium text-rose-200 mb-1">Alt İmza / İsimler & Tarih</label>
+                    <input type="text" id="input-signature" placeholder="Örn: Mert & Elif • 14.12.2026" class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-rose-400/25 text-sm text-white focus:outline-none focus:border-amber-400">
+                </div>
+
+                <div class="pt-2 flex gap-2">
+                    <button type="button" onclick="resetMessageDefaults()" class="px-3.5 py-2.5 rounded-xl bg-white/10 text-xs text-rose-200 hover:bg-white/15">
+                        Sıfırla
+                    </button>
+                    <button type="submit" class="flex-1 py-2.5 px-3 rounded-xl bg-gradient-to-r from-rose-700 via-red-600 to-amber-500 text-white text-xs sm:text-sm font-semibold shadow-lg">
+                        Kaydet & Paylaş Linki Kopyala
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Bildirim Çubuğu (Kopyalandı Mesajı İçin) -->
+    <div id="toast-banner" class="fixed top-16 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full bg-amber-500 text-rose-950 text-xs font-bold shadow-xl opacity-0 pointer-events-none transition-opacity duration-300">
+        Özel Aşk Linki Panoya Kopyalandı! ❤️
+    </div>
+
+    <!-- ========================================== -->
+    <!-- JAVASCRIPT: 60 FPS KRALİYET GÜLÜ MOTORU    -->
+    <!-- ========================================== -->
+    <script>
+        const canvas = document.getElementById('garden-canvas');
+        const ctx = canvas.getContext('2d', { alpha: true });
+
+        let width = window.innerWidth;
+        let height = window.innerHeight;
+        let dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+
+        function setupCanvasResolution() {
+            width = window.innerWidth;
+            height = window.innerHeight;
+            dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+            canvas.width = Math.floor(width * dpr);
+            canvas.height = Math.floor(height * dpr);
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        setupCanvasResolution();
+
+        let resizeTimer = null;
+        window.addEventListener('resize', () => {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(() => {
+                setupCanvasResolution();
+                initAmbientSky();
+                if (isBloomed) {
+                    buildGardenLayout();
+                }
+            }, 150);
+        });
+
+        // ==========================================
+        // 1. MESAJ YÖNETİMİ & PAYLAŞIM LİNKİ
+        // ==========================================
+        const DEFAULT_MSG = {
+            line1: "Seni Çok Seviyorum, İyi Ki Varsın!",
+            line2: "1. Yıl Dönümümüz Kutlu Olsun ❤️",
+            signature: ""
+        };
+
+        let messageData = { ...DEFAULT_MSG };
+
+        function showToast(text) {
+            const toast = document.getElementById('toast-banner');
+            toast.textContent = text;
+            toast.classList.remove('opacity-0');
+            setTimeout(() => toast.classList.add('opacity-0'), 2800);
+        }
+
+        function loadMessage() {
+            try {
+                if (window.location.hash && window.location.hash.startsWith('#m=')) {
+                    const encoded = decodeURIComponent(window.location.hash.slice(3));
+                    const parsed = JSON.parse(atob(encoded));
+                    messageData = { ...DEFAULT_MSG, ...parsed };
+                    applyMessageToDOM();
+                    return;
+                }
+                const saved = localStorage.getItem('royalLoveRoseMsg_v1');
+                if (saved) messageData = { ...DEFAULT_MSG, ...JSON.parse(saved) };
+            } catch (e) {}
+            applyMessageToDOM();
+        }
+
+        function applyMessageToDOM() {
+            document.getElementById('msg-line-1').textContent = messageData.line1;
+            document.getElementById('msg-line-2').textContent = messageData.line2;
+            const sigEl = document.getElementById('msg-signature');
+            if (messageData.signature && messageData.signature.trim() !== "") {
+                sigEl.textContent = messageData.signature;
+                sigEl.classList.remove('hidden');
+            } else {
+                sigEl.classList.add('hidden');
+            }
+        }
+
+        function openEditModal() {
+            document.getElementById('input-line-1').value = messageData.line1;
+            document.getElementById('input-line-2').value = messageData.line2;
+            document.getElementById('input-signature').value = messageData.signature || "";
+            document.getElementById('edit-modal').classList.remove('hidden');
+        }
+
+        function closeEditModal() {
+            document.getElementById('edit-modal').classList.add('hidden');
+        }
+
+        function copyTextFallback(text) {
+            const textArea = document.createElement("textarea");
+            textArea.value = text;
+            textArea.style.position = "fixed";
+            textArea.style.left = "-9999px";
+            document.body.appendChild(textArea);
+            textArea.select();
+            try {
+                document.execCommand('copy');
+                showToast("Özel Aşk Linki Panoya Kopyalandı! ❤️");
+            } catch (err) {
+                showToast("Mesaj Kaydedildi! ❤️");
+            }
+            document.body.removeChild(textArea);
+        }
+
+        function saveCustomMessage(e) {
+            e.preventDefault();
+            messageData.line1 = document.getElementById('input-line-1').value.trim();
+            messageData.line2 = document.getElementById('input-line-2').value.trim();
+            messageData.signature = document.getElementById('input-signature').value.trim();
+            try {
+                localStorage.setItem('royalLoveRoseMsg_v1', JSON.stringify(messageData));
+                const encoded = btoa(encodeURIComponent(JSON.stringify(messageData)));
+                history.replaceState(null, '', '#m=' + encoded);
+                copyTextFallback(window.location.href);
+            } catch (err) {}
+            applyMessageToDOM();
+            closeEditModal();
+            triggerPetalRain();
+        }
+
+        function resetMessageDefaults() {
+            messageData = { ...DEFAULT_MSG };
+            try {
+                localStorage.removeItem('royalLoveRoseMsg_v1');
+                history.replaceState(null, '', window.location.pathname);
+            } catch (err) {}
+            applyMessageToDOM();
+            closeEditModal();
+            showToast("Varsayılan Mesaja Dönüldü");
+        }
+
+        // ==========================================
+        // 2. WEB AUDIO API - SIZINTISIZ ARP MELODİSİ
+        // ==========================================
+        let audioCtx = null;
+        let isAudioPlaying = false;
+        let melodyTimer = null;
+
+        const ROMANTIC_CHORDS = [
+            [261.63, 329.63, 392.00, 493.88, 523.25], // Cmaj7
+            [220.00, 261.63, 329.63, 392.00, 493.88], // Am9
+            [174.61, 220.00, 261.63, 349.23, 440.00], // Fmaj7
+            [196.00, 246.94, 293.66, 392.00, 493.88]  // G6
+        ];
+        let chordIdx = 0;
+        let noteStep = 0;
+
+        function initAudio() {
+            if (!audioCtx) {
+                const AudioContext = window.AudioContext || window.webkitAudioContext;
+                audioCtx = new AudioContext();
+            }
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+        }
+
+        function playSoftNote(freq, duration = 2.0, volume = 0.075) {
+            if (!audioCtx || !isAudioPlaying) return;
+            const now = audioCtx.currentTime;
+
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, now);
+
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.exponentialRampToValueAtTime(volume, now + 0.06);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+
+            osc.start(now);
+            osc.stop(now + duration);
+            osc.onended = () => {
+                osc.disconnect();
+                gain.disconnect();
+            };
+        }
+
+        function playBloomChime() {
+            if (!isAudioPlaying) return;
+            const sparkleNotes = [523.25, 659.25, 783.99, 987.77, 1046.50, 1318.51];
+            sparkleNotes.forEach((n, idx) => {
+                setTimeout(() => playSoftNote(n, 2.4, 0.085), idx * 95);
+            });
+        }
+
+        function startRomanticMelody() {
+            initAudio();
+            isAudioPlaying = true;
+            updateAudioUI();
+
+            if (melodyTimer) clearInterval(melodyTimer);
+            melodyTimer = setInterval(() => {
+                if (!isAudioPlaying || document.hidden) return;
+                const currentChord = ROMANTIC_CHORDS[chordIdx];
+                const freq = currentChord[noteStep % currentChord.length];
+                playSoftNote(freq, 2.2, 0.06);
+
+                noteStep++;
+                if (noteStep >= currentChord.length) {
+                    noteStep = 0;
+                    chordIdx = (chordIdx + 1) % ROMANTIC_CHORDS.length;
+                }
+            }, 540);
+        }
+
+        function stopRomanticMelody() {
+            isAudioPlaying = false;
+            if (melodyTimer) clearInterval(melodyTimer);
+            updateAudioUI();
+        }
+
+        function toggleAudio() {
+            if (isAudioPlaying) {
+                stopRomanticMelody();
+            } else {
+                startRomanticMelody();
+            }
+        }
+
+        function updateAudioUI() {
+            const icon = document.getElementById('audio-icon');
+            const label = document.getElementById('audio-label');
+            if (isAudioPlaying) {
+                icon.className = 'fa-solid fa-volume-high text-amber-300';
+                label.textContent = 'Müzik Açık';
+            } else {
+                icon.className = 'fa-solid fa-volume-xmark text-rose-300/75';
+                label.textContent = 'Müzik';
+            }
+        }
+
+        // ==========================================
+        // 3. OFFSCREEN SPRITE ÖNBELLEĞİ (KALP YAPRAKLI GÜL)
+        // ==========================================
+        const PALETTES = {
+            velvetCrimson: {
+                core: '#4c0519',
+                mid: '#be123c',
+                outer: '#f43f5e',
+                rim: '#fde047',
+                glow: 'rgba(225, 29, 72, 0.48)'
+            },
+            rubyPassion: {
+                core: '#881337',
+                mid: '#e11d48',
+                outer: '#fb7185',
+                rim: '#fef08a',
+                glow: 'rgba(244, 63, 94, 0.45)'
+            },
+            coralBlush: {
+                core: '#9f1239',
+                mid: '#f43f5e',
+                outer: '#fda4af',
+                rim: '#fffbeb',
+                glow: 'rgba(251, 113, 133, 0.42)'
+            },
+            royalBurgundy: {
+                core: '#2e0210',
+                mid: '#9f1239',
+                outer: '#e11d48',
+                rim: '#fbbf24',
+                glow: 'rgba(190, 18, 60, 0.46)'
+            }
+        };
+
+        const SPRITES = {
+            petalSprites: {}, // Kalp formunda gül taç yaprağı sprite'ları
+            auraSprites: {},  // Dış ışık halesi sprite'ları
+            coreSprite: null, // Gül merkezindeki parlayan altın kalp polenleri
+            goldSpark: null,  // Altın kıvılcım bokeh
+            rubySpark: null,  // Yakut kıvılcım bokeh
+            heartGold: null,  // Altın kalp
+            heartRuby: null,  // Yakut kırmızı kalp
+            heartPink: null,  // Mercan pembe kalp
+            rosePetal: null,  // Süzülen kalp formunda kırmızı gül yaprağı
+            velvetPetal: null // Süzülen koyu kadife gül yaprağı
+        };
+
+        function createOffscreenCanvas(w, h) {
+            const c = document.createElement('canvas');
+            c.width = w;
+            c.height = h;
+            return c;
+        }
+
+        function drawHeartPath(ctx, cx, bottomY, width, height) {
+            const topY = bottomY - height;
+            const dipY = topY + height * 0.24;
+            ctx.beginPath();
+            ctx.moveTo(cx, bottomY);
+            // Sol kavis ve kalp lobu
+            ctx.bezierCurveTo(cx - width * 0.58, bottomY - height * 0.36, cx - width * 0.62, topY, cx - width * 0.24, topY);
+            ctx.bezierCurveTo(cx - width * 0.08, topY, cx, dipY * 0.92, cx, dipY);
+            // Sağ kalp lobu ve kavis
+            ctx.bezierCurveTo(cx, dipY * 0.92, cx + width * 0.08, topY, cx + width * 0.24, topY);
+            ctx.bezierCurveTo(cx + width * 0.62, topY, cx + width * 0.58, bottomY - height * 0.36, cx, bottomY);
+            ctx.closePath();
+        }
+
+        function buildSpriteCache() {
+            // 1. Kalp Formunda Gül Taç Yaprakları & Hale Sprite'ları
+            Object.keys(PALETTES).forEach(key => {
+                const pal = PALETTES[key];
+
+                // Kalp Şeklinde Gül Yaprağı (140x160)
+                const pCan = createOffscreenCanvas(140, 160);
+                const pCtx = pCan.getContext('2d');
+                const grad = pCtx.createLinearGradient(70, 152, 70, 10);
+                grad.addColorStop(0, pal.core);
+                grad.addColorStop(0.48, pal.mid);
+                grad.addColorStop(0.86, pal.outer);
+                grad.addColorStop(1, pal.rim);
+
+                pCtx.fillStyle = grad;
+                drawHeartPath(pCtx, 70, 152, 122, 140);
+                pCtx.fill();
+
+                // Altın kenar ışıltısı
+                pCtx.strokeStyle = 'rgba(253, 224, 71, 0.62)';
+                pCtx.lineWidth = 1.6;
+                pCtx.stroke();
+
+                // Yaprak içi kadife damar vurgusu
+                pCtx.strokeStyle = 'rgba(255, 228, 230, 0.22)';
+                pCtx.lineWidth = 1;
+                pCtx.beginPath();
+                pCtx.moveTo(70, 144);
+                pCtx.quadraticCurveTo(66, 85, 52, 34);
+                pCtx.moveTo(70, 144);
+                pCtx.quadraticCurveTo(74, 85, 88, 34);
+                pCtx.stroke();
+
+                SPRITES.petalSprites[key] = pCan;
+
+                // Dış Işık Halesi (256x256)
+                const aCan = createOffscreenCanvas(256, 256);
+                const aCtx = aCan.getContext('2d');
+                const aGrad = aCtx.createRadialGradient(128, 128, 12, 128, 128, 124);
+                aGrad.addColorStop(0, pal.glow);
+                aGrad.addColorStop(1, 'rgba(0,0,0,0)');
+                aCtx.fillStyle = aGrad;
+                aCtx.fillRect(0, 0, 256, 256);
+                SPRITES.auraSprites[key] = aCan;
+            });
+
+            // 2. Gül Merkezi: Parlayan Altın Kalp Polenleri (128x128)
+            const cCan = createOffscreenCanvas(128, 128);
+            const cCtx = cCan.getContext('2d');
+            const cGrad = cCtx.createRadialGradient(64, 64, 2, 64, 64, 52);
+            cGrad.addColorStop(0, '#fffbeb');
+            cGrad.addColorStop(0.38, '#fde047');
+            cGrad.addColorStop(0.75, 'rgba(244, 63, 94, 0.35)');
+            cGrad.addColorStop(1, 'rgba(245, 158, 11, 0)');
+            cCtx.fillStyle = cGrad;
+            cCtx.beginPath();
+            cCtx.arc(64, 64, 52, 0, Math.PI * 2);
+            cCtx.fill();
+
+            // Merkezde parlayan altın kalp
+            cCtx.fillStyle = '#ffffff';
+            drawHeartPath(cCtx, 64, 75, 24, 22);
+            cCtx.fill();
+
+            // Etrafında dönen altın polen tanecikleri
+            cCtx.fillStyle = '#fef08a';
+            for (let s = 0; s < 16; s++) {
+                const ang = (s * Math.PI * 2) / 16;
+                cCtx.beginPath();
+                cCtx.arc(64 + Math.cos(ang) * 42, 64 + Math.sin(ang) * 42, 3, 0, Math.PI * 2);
+                cCtx.fill();
+            }
+            SPRITES.coreSprite = cCan;
+
+            // 3. Parlayan Kıvılcım Sprite'ları (32x32)
+            function makeSpark(inner, outer) {
+                const sc = createOffscreenCanvas(32, 32);
+                const sctx = sc.getContext('2d');
+                const sg = sctx.createRadialGradient(16, 16, 1, 16, 16, 15);
+                sg.addColorStop(0, '#ffffff');
+                sg.addColorStop(0.35, inner);
+                sg.addColorStop(1, outer);
+                sctx.fillStyle = sg;
+                sctx.fillRect(0, 0, 32, 32);
+                return sc;
+            }
+            SPRITES.goldSpark = makeSpark('#fde047', 'rgba(253, 224, 71, 0)');
+            SPRITES.rubySpark = makeSpark('#fb7185', 'rgba(225, 29, 72, 0)');
+
+            // 4. Minik Kalp Sprite'ları (32x32)
+            function makeHeartSprite(c1, c2) {
+                const hc = createOffscreenCanvas(32, 32);
+                const hctx = hc.getContext('2d');
+                const hg = hctx.createLinearGradient(16, 4, 16, 28);
+                hg.addColorStop(0, c1);
+                hg.addColorStop(1, c2);
+                hctx.fillStyle = hg;
+                drawHeartPath(hctx, 16, 27, 22, 22);
+                hctx.fill();
+                return hc;
+            }
+            SPRITES.heartGold = makeHeartSprite('#fef08a', '#f59e0b');
+            SPRITES.heartRuby = makeHeartSprite('#fb7185', '#be123c');
+            SPRITES.heartPink = makeHeartSprite('#ffe4e6', '#f43f5e');
+
+            // 5. Süzülen Kalp Formunda Gül Yaprakları (36x32)
+            function makeFloatingRosePetal(c1, c2) {
+                const fc = createOffscreenCanvas(36, 32);
+                const fctx = fc.getContext('2d');
+                const fg = fctx.createLinearGradient(18, 2, 18, 30);
+                fg.addColorStop(0, c1);
+                fg.addColorStop(1, c2);
+                fctx.fillStyle = fg;
+                drawHeartPath(fctx, 18, 29, 28, 25);
+                fctx.fill();
+                return fc;
+            }
+            SPRITES.rosePetal = makeFloatingRosePetal('#fb7185', '#be123c');
+            SPRITES.velvetPetal = makeFloatingRosePetal('#e11d48', '#4c0519');
+        }
+
+        // ==========================================
+        // 4. OBJECT POOLING & KRALİYET GÜLÜ SAHNESİ
+        // ==========================================
+        let isBloomed = false;
+        let bloomStartTime = 0;
+
+        const MAX_STARS = 55;
+        const MAX_FIREFLIES = 20;
+        const MAX_PARTICLES = 90;
+        const MAX_PETALS = 28;
+        const MAX_FLOATING_HEARTS = 8;
+        const MAX_TAP_ROSES = 10;
+
+        const stars = [];
+        const fireflies = [];
+        const shockwaves = [];
+        const particlePool = Array.from({ length: MAX_PARTICLES }, () => ({
+            active: false, x: 0, y: 0, vx: 0, vy: 0, size: 1, alpha: 0, decay: 0.02, sprite: null
+        }));
+        // Süzülen gül yaprakları için Object Pool (Zero GC)
+        const petalPool = Array.from({ length: MAX_PETALS }, () => ({
+            active: false, x: 0, y: 0, vx: 0, vy: 0, scale: 1, rot: 0, rotSpeed: 0, swayPhase: 0, sprite: null, loop: true
+        }));
+        const floatingHearts = [];
+        const vines = [];
+        const baseRoses = [];
+        const tapRoses = [];
+
+        function initAmbientSky() {
+            stars.length = 0;
+            fireflies.length = 0;
+            for (let i = 0; i < MAX_STARS; i++) {
+                stars.push({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    r: Math.random() * 1.5 + 0.4,
+                    phase: Math.random() * Math.PI * 2,
+                    speed: 0.015 + Math.random() * 0.025
+                });
+            }
+            for (let i = 0; i < MAX_FIREFLIES; i++) {
+                const r = Math.random();
+                fireflies.push({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    vx: (Math.random() - 0.5) * 0.55,
+                    vy: -0.2 - Math.random() * 0.45,
+                    size: 13 + Math.random() * 9,
+                    sprite: r > 0.55 ? SPRITES.heartGold : (r > 0.25 ? SPRITES.goldSpark : SPRITES.heartRuby),
+                    phase: Math.random() * Math.PI * 2
+                });
+            }
+        }
+
+        // 7 Katmanlı Kalp Yapraklı Aşk Gülü Sınıfı
+        class RoyalLoveRose {
+            constructor(x, y, maxRadius, delay, paletteKey, isMain = false) {
+                this.x = x;
+                this.y = y;
+                this.maxRadius = maxRadius;
+                this.delay = delay;
+                this.paletteKey = paletteKey;
+                this.isMain = isMain;
+                this.progress = 0;
+                this.rotation = Math.random() * Math.PI * 2;
+                this.rotSpeed = (isMain ? 0.0024 : 0.0042) * (Math.random() > 0.5 ? 1 : -1);
+                this.pulsePhase = Math.random() * Math.PI * 2;
+            }
+
+            update(elapsed) {
+                const t = Math.max(0, elapsed - this.delay);
+                const duration = this.isMain ? 2.35 : 1.55;
+                const raw = Math.min(1, t / duration);
+                this.progress = 1 - Math.pow(1 - raw, 3);
+                this.rotation += this.rotSpeed;
+                this.pulsePhase += 0.032;
+            }
+
+            draw(ctx) {
+                if (this.progress <= 0.01) return;
+
+                const breathe = 1 + Math.sin(this.pulsePhase) * 0.03;
+                const currentRadius = this.maxRadius * this.progress * breathe;
+                const petalSprite = SPRITES.petalSprites[this.paletteKey];
+                const auraSprite = SPRITES.auraSprites[this.paletteKey];
+
+                ctx.save();
+                ctx.translate(this.x, this.y);
+
+                // 1. Dış Işık Halesi
+                const auraSize = currentRadius * 2.65;
+                ctx.drawImage(auraSprite, -auraSize * 0.5, -auraSize * 0.5, auraSize, auraSize);
+
+                ctx.rotate(this.rotation);
+
+                // 2. Katman Katman Kalp Taç Yapraklar (Ana gül 7 katman, yan güller 4 katman)
+                const layers = this.isMain ? 7 : 4;
+                for (let l = layers; l >= 1; l--) {
+                    const layerRatio = l / layers;
+                    const layerProgress = Math.max(0, Math.min(1, (this.progress * 1.25) - (1 - layerRatio) * 0.25));
+                    if (layerProgress <= 0.02) continue;
+
+                    const petalCount = this.isMain ? (5 + l * 2) : (5 + l);
+                    const petalLen = currentRadius * (0.28 + layerRatio * 0.72) * layerProgress;
+                    const petalWidth = petalLen * (0.94 - layerRatio * 0.14);
+                    const layerAngleOffset = l * 0.52 + (1 - layerProgress) * 0.85;
+
+                    ctx.save();
+                    ctx.rotate(layerAngleOffset);
+
+                    const stepAngle = (Math.PI * 2) / petalCount;
+                    for (let p = 0; p < petalCount; p++) {
+                        ctx.rotate(stepAngle);
+                        ctx.drawImage(petalSprite, -petalWidth * 0.5, -petalLen, petalWidth, petalLen);
+                    }
+                    ctx.restore();
+                }
+
+                // 3. Altın Kalp Polenli Gül Merkezi
+                const coreSize = currentRadius * 0.44;
+                ctx.drawImage(SPRITES.coreSprite, -coreSize * 0.5, -coreSize * 0.5, coreSize, coreSize);
+
+                ctx.restore();
+            }
+        }
+
+        // Zarif Altın Sarmaşıklar & Kalp Yaprakları
+        class GoldenLoveVine {
+            constructor(startX, startY, endX, endY, ctrlX, ctrlY, delay) {
+                this.delay = delay;
+                this.progress = 0;
+                this.points = [];
+                const totalSteps = 28;
+                for (let i = 0; i <= totalSteps; i++) {
+                    const t = i / totalSteps;
+                    const invT = 1 - t;
+                    this.points.push({
+                        x: invT * invT * startX + 2 * invT * t * ctrlX + t * t * endX,
+                        y: invT * invT * startY + 2 * invT * t * ctrlY + t * t * endY
+                    });
+                }
+            }
+
+            update(elapsed) {
+                const t = Math.max(0, elapsed - this.delay);
+                this.progress = Math.min(1, t / 1.65);
+            }
+
+            draw(ctx) {
+                if (this.progress <= 0) return;
+                const maxIdx = Math.floor((this.points.length - 1) * this.progress);
+                if (maxIdx < 1) return;
+
+                ctx.save();
+                ctx.strokeStyle = 'rgba(253, 224, 71, 0.55)';
+                ctx.lineWidth = 2;
+                ctx.lineCap = 'round';
+
+                ctx.beginPath();
+                ctx.moveTo(this.points[0].x, this.points[0].y);
+                for (let i = 1; i <= maxIdx; i++) {
+                    ctx.lineTo(this.points[i].x, this.points[i].y);
+                }
+                ctx.stroke();
+
+                for (let j = 6; j <= maxIdx; j += 7) {
+                    const pt = this.points[j];
+                    ctx.drawImage(SPRITES.heartRuby, pt.x - 7, pt.y - 7, 14, 14);
+                }
+                ctx.restore();
+            }
+        }
+
+        // Yükselen Parlayan Kalpler
+        class FloatingLoveHeart {
+            constructor() {
+                this.reset();
+            }
+            reset() {
+                this.x = Math.random() * width;
+                this.y = height + 30;
+                this.vx = (Math.random() - 0.5) * 1.1;
+                this.vy = -0.9 - Math.random() * 1.15;
+                this.size = 14 + Math.random() * 10;
+                this.phase = Math.random() * Math.PI * 2;
+                this.sprite = Math.random() > 0.45 ? SPRITES.heartRuby : SPRITES.heartGold;
+            }
+            update() {
+                this.phase += 0.05;
+                this.x += this.vx + Math.sin(this.phase) * 0.7;
+                this.y += this.vy;
+                if (this.y < -35) this.reset();
+            }
+            draw(ctx) {
+                ctx.globalAlpha = 0.85;
+                ctx.drawImage(this.sprite, this.x - this.size * 0.5, this.y - this.size * 0.5, this.size, this.size);
+                ctx.globalAlpha = 1;
+            }
+        }
+
+        function buildGardenLayout() {
+            baseRoses.length = 0;
+            vines.length = 0;
+
+            const minDim = Math.min(width, height);
+            const cx = width / 2;
+            const cy = height / 2;
+
+            // 1. Merkezdeki Devasa 7 Katmanlı Kraliyet Aşk Gülü
+            baseRoses.push(new RoyalLoveRose(cx, cy, minDim * 0.43, 0.06, 'velvetCrimson', true));
+
+            // 2. Çelenk Gülleri
+            const ringPositions = [
+                { angle: -Math.PI * 0.78, dist: minDim * 0.36, r: minDim * 0.16, d: 0.45, pal: 'rubyPassion' },
+                { angle: -Math.PI * 0.22, dist: minDim * 0.36, r: minDim * 0.16, d: 0.55, pal: 'coralBlush' },
+                { angle: Math.PI * 0.78,  dist: minDim * 0.36, r: minDim * 0.17, d: 0.65, pal: 'coralBlush' },
+                { angle: Math.PI * 0.22,  dist: minDim * 0.36, r: minDim * 0.17, d: 0.75, pal: 'rubyPassion' },
+                { angle: -Math.PI * 0.5,  dist: minDim * 0.40, r: minDim * 0.14, d: 0.85, pal: 'royalBurgundy' },
+                { angle: Math.PI * 0.5,   dist: minDim * 0.40, r: minDim * 0.14, d: 0.95, pal: 'royalBurgundy' }
+            ];
+
+            ringPositions.forEach(pos => {
+                baseRoses.push(new RoyalLoveRose(
+                    cx + Math.cos(pos.angle) * pos.dist,
+                    cy + Math.sin(pos.angle) * pos.dist,
+                    pos.r, pos.d, pos.pal, false
+                ));
+            });
+
+            // 3. Köşe Gülleri
+            const corners = [
+                { x: width * 0.1, y: height * 0.14, r: minDim * 0.13, d: 1.0, pal: 'rubyPassion' },
+                { x: width * 0.9, y: height * 0.14, r: minDim * 0.13, d: 1.1, pal: 'coralBlush' },
+                { x: width * 0.12, y: height * 0.86, r: minDim * 0.14, d: 1.2, pal: 'royalBurgundy' },
+                { x: width * 0.88, y: height * 0.86, r: minDim * 0.14, d: 1.3, pal: 'rubyPassion' }
+            ];
+            corners.forEach(c => baseRoses.push(new RoyalLoveRose(c.x, c.y, c.r, c.d, c.pal, false)));
+
+            // 4. Altın Aşk Sarmaşıkları
+            vines.push(new GoldenLoveVine(0, 0, cx - minDim * 0.2, cy - minDim * 0.2, width * 0.35, height * 0.08, 0.25));
+            vines.push(new GoldenLoveVine(width, 0, cx + minDim * 0.2, cy - minDim * 0.2, width * 0.65, height * 0.08, 0.35));
+            vines.push(new GoldenLoveVine(0, height, cx - minDim * 0.2, cy + minDim * 0.2, width * 0.35, height * 0.92, 0.45));
+            vines.push(new GoldenLoveVine(width, height, cx + minDim * 0.2, cy + minDim * 0.2, width * 0.65, height * 0.92, 0.55));
+        }
+
+        // Altın & Yakut Işık Şok Dalgaları + Kalp/Kıvılcım Patlaması (Object Pool)
+        function spawnExplosion(x, y, count = 38) {
+            if (shockwaves.length < 5) {
+                shockwaves.push({ x, y, r: 10, alpha: 0.95, color: '253, 224, 71' });
+                shockwaves.push({ x, y, r: 4, alpha: 0.85, color: '244, 63, 94' });
+            }
+
+            let spawned = 0;
+            for (let i = 0; i < MAX_PARTICLES && spawned < count; i++) {
+                const pt = particlePool[i];
+                if (!pt.active) {
+                    const angle = Math.random() * Math.PI * 2;
+                    const speed = 1.6 + Math.random() * 6.0;
+                    const r = Math.random();
+
+                    pt.active = true;
+                    pt.x = x;
+                    pt.y = y;
+                    pt.vx = Math.cos(angle) * speed;
+                    pt.vy = Math.sin(angle) * speed;
+                    pt.size = r > 0.5 ? (15 + Math.random() * 9) : (12 + Math.random() * 10);
+                    pt.alpha = 1;
+                    pt.decay = 0.015 + Math.random() * 0.016;
+                    pt.sprite = r > 0.68 ? SPRITES.heartRuby
+                              : (r > 0.42 ? SPRITES.heartGold
+                              : (r > 0.2 ? SPRITES.goldSpark : SPRITES.rubySpark));
+                    spawned++;
+                }
+            }
+        }
+
+        // Object Pool'dan Süzülen Kırmızı Gül Yaprakları & Kalpler Yağdır
+        function spawnPetals(count = 22) {
+            let spawned = 0;
+            for (let i = 0; i < MAX_PETALS && spawned < count; i++) {
+                const p = petalPool[i];
+                if (!p.active) {
+                    const r = Math.random();
+                    p.active = true;
+                    p.x = Math.random() * width;
+                    p.y = -25 - Math.random() * height * 0.35;
+                    p.vx = (Math.random() - 0.5) * 1.35;
+                    p.vy = 1.3 + Math.random() * 1.65;
+                    p.scale = 0.55 + Math.random() * 0.45;
+                    p.rot = Math.random() * Math.PI * 2;
+                    p.rotSpeed = (Math.random() - 0.5) * 0.05;
+                    p.swayPhase = Math.random() * Math.PI * 2;
+                    p.sprite = r > 0.45 ? SPRITES.rosePetal : (r > 0.2 ? SPRITES.velvetPetal : SPRITES.heartRuby);
+                    spawned++;
+                }
+            }
+        }
+
+        // ==========================================
+        // 5. ANA ETKİLEŞİM TETİKLEYİCİLERİ
+        // ==========================================
+        function triggerBloomSequence() {
+            if (isBloomed) return;
+            isBloomed = true;
+            bloomStartTime = performance.now();
+
+            // Romantik enerji titreşimi
+            document.body.classList.remove('romantic-shake');
+            void document.body.offsetWidth;
+            document.body.classList.add('romantic-shake');
+
+            document.getElementById('seed-overlay').classList.add('hidden-fade');
+
+            startRomanticMelody();
+            playBloomChime();
+
+            spawnExplosion(width / 2, height / 2, 68);
+            buildGardenLayout();
+            spawnPetals(26);
+
+            floatingHearts.length = 0;
+            for (let i = 0; i < MAX_FLOATING_HEARTS; i++) {
+                floatingHearts.push(new FloatingLoveHeart());
+            }
+
+            setTimeout(() => {
+                document.getElementById('message-container').classList.add('visible');
+                const bottomCtrl = document.getElementById('bottom-controls');
+                bottomCtrl.classList.remove('opacity-0', 'pointer-events-none');
+            }, 1950);
+        }
+
+        function replayBloom() {
+            isBloomed = false;
+            baseRoses.length = 0;
+            tapRoses.length = 0;
+            vines.length = 0;
+            floatingHearts.length = 0;
+            for (let i = 0; i < MAX_PETALS; i++) {
+                petalPool[i].active = false;
+            }
+
+            document.getElementById('message-container').classList.remove('visible');
+            const bottomCtrl = document.getElementById('bottom-controls');
+            bottomCtrl.classList.add('opacity-0', 'pointer-events-none');
+            document.getElementById('seed-overlay').classList.remove('hidden-fade');
+        }
+
+        function triggerPetalRain() {
+            spawnPetals(26);
+            spawnExplosion(width * (0.25 + Math.random() * 0.5), height * (0.25 + Math.random() * 0.4), 38);
+            if (isAudioPlaying) playBloomChime();
+        }
+
+        // Dokunulan yerde yeni mini kırmızı gül açtırma
+        canvas.addEventListener('pointerdown', (e) => {
+            if (!isBloomed) {
+                triggerBloomSequence();
+                return;
+            }
+            const rect = canvas.getBoundingClientRect();
+            const tx = e.clientX - rect.left;
+            const ty = e.clientY - rect.top;
+
+            spawnExplosion(tx, ty, 22);
+
+            const palKeys = Object.keys(PALETTES);
+            const randomPalKey = palKeys[Math.floor(Math.random() * palKeys.length)];
+            const miniSize = 38 + Math.random() * 30;
+            const currentElapsed = (performance.now() - bloomStartTime) / 1000;
+
+            if (tapRoses.length >= MAX_TAP_ROSES) {
+                tapRoses.shift();
+            }
+            tapRoses.push(new RoyalLoveRose(tx, ty, miniSize, currentElapsed, randomPalKey, false));
+
+            if (isAudioPlaying) {
+                const notes = [523.25, 659.25, 783.99, 1046.50];
+                playSoftNote(notes[Math.floor(Math.random() * notes.length)], 1.5, 0.055);
+            }
+        });
+
+        // ==========================================
+        // 6. 60 FPS ANA ANİMASYON DÖNGÜSÜ
+        // ==========================================
+        function animate(now) {
+            if (document.hidden) {
+                requestAnimationFrame(animate);
+                return;
+            }
+
+            ctx.clearRect(0, 0, width, height);
+
+            // 1. Yıldızlar
+            ctx.fillStyle = '#ffe4e6';
+            for (let i = 0; i < stars.length; i++) {
+                const s = stars[i];
+                s.phase += s.speed;
+                ctx.globalAlpha = 0.25 + Math.abs(Math.sin(s.phase)) * 0.72;
+                ctx.beginPath();
+                ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                ctx.fill();
+            }
+
+            // 2. Minik Kalpler & Altın Ateşböcekleri
+            for (let i = 0; i < fireflies.length; i++) {
+                const f = fireflies[i];
+                f.x += f.vx;
+                f.y += f.vy;
+                f.phase += 0.04;
+                if (f.x < 0) f.x = width;
+                else if (f.x > width) f.x = 0;
+                if (f.y < -15) f.y = height + 15;
+                else if (f.y > height + 15) f.y = -15;
+
+                ctx.globalAlpha = 0.3 + Math.abs(Math.sin(f.phase)) * 0.7;
+                ctx.drawImage(f.sprite, f.x - f.size * 0.5, f.y - f.size * 0.5, f.size, f.size);
+            }
+            ctx.globalAlpha = 1;
+
+            // 3. Altın & Yakut Şok Dalgaları
+            for (let i = shockwaves.length - 1; i >= 0; i--) {
+                const sw = shockwaves[i];
+                sw.r += 9.5;
+                sw.alpha *= 0.935;
+                if (sw.alpha < 0.03) {
+                    shockwaves.splice(i, 1);
+                    continue;
+                }
+                ctx.strokeStyle = `rgba(${sw.color}, ${sw.alpha})`;
+                ctx.lineWidth = 2.6;
+                ctx.beginPath();
+                ctx.arc(sw.x, sw.y, sw.r, 0, Math.PI * 2);
+                ctx.stroke();
+            }
+
+            // 4. Kraliyet Aşk Gülleri, Altın Sarmaşıklar & Uçuşan Kalpler
+            if (isBloomed) {
+                const elapsed = (now - bloomStartTime) / 1000;
+
+                for (let i = 0; i < vines.length; i++) {
+                    vines[i].update(elapsed);
+                    vines[i].draw(ctx);
+                }
+
+                for (let i = 0; i < baseRoses.length; i++) {
+                    baseRoses[i].update(elapsed);
+                    baseRoses[i].draw(ctx);
+                }
+
+                for (let i = 0; i < tapRoses.length; i++) {
+                    tapRoses[i].update(elapsed);
+                    tapRoses[i].draw(ctx);
+                }
+
+                for (let i = 0; i < floatingHearts.length; i++) {
+                    floatingHearts[i].update();
+                    floatingHearts[i].draw(ctx);
+                }
+            }
+
+            // 5. Havuzdaki Süzülen Kalp Yaprakları (Object Pool - Zero GC)
+            for (let i = 0; i < MAX_PETALS; i++) {
+                const p = petalPool[i];
+                if (!p.active) continue;
+
+                p.swayPhase += 0.04;
+                p.x += p.vx + Math.sin(p.swayPhase) * 1.1;
+                p.y += p.vy;
+                p.rot += p.rotSpeed;
+
+                if (p.y > height + 35) {
+                    if (isBloomed) {
+                        p.y = -25;
+                        p.x = Math.random() * width;
+                    } else {
+                        p.active = false;
+                        continue;
+                    }
+                }
+
+                ctx.save();
+                ctx.translate(p.x, p.y);
+                ctx.rotate(p.rot);
+                const w = 36 * p.scale;
+                const h = 32 * p.scale;
+                ctx.drawImage(p.sprite, -w * 0.5, -h * 0.5, w, h);
+                ctx.restore();
+            }
+
+            // 6. Havuzdaki Kıvılcım ve Kalp Patlamaları (Object Pool - Zero GC)
+            for (let i = 0; i < MAX_PARTICLES; i++) {
+                const pt = particlePool[i];
+                if (!pt.active) continue;
+
+                pt.x += pt.vx;
+                pt.y += pt.vy;
+                pt.vx *= 0.95;
+                pt.vy *= 0.95;
+                pt.alpha -= pt.decay;
+
+                if (pt.alpha <= 0.02) {
+                    pt.active = false;
+                    continue;
+                }
+
+                ctx.globalAlpha = pt.alpha;
+                ctx.drawImage(pt.sprite, pt.x - pt.size * 0.5, pt.y - pt.size * 0.5, pt.size, pt.size);
+            }
+            ctx.globalAlpha = 1;
+
+            requestAnimationFrame(animate);
+        }
+
+        // Sayfa Yüklendiğinde Sprite Önbelleğini Kur ve Başlat
+        window.onload = function() {
+            buildSpriteCache();
+            loadMessage();
+            initAmbientSky();
+            requestAnimationFrame(animate);
+        };
+    </script>
+</body>
+</html>
